@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="font-[Inter] bg-[#101010]">
+    <header class="w-100 h-[120px] flex justify-between items-center p-[0_24px] lg:gap-[150px] lg:p-[0_100px]">
+        <img src="./images/Logo.png" alt="Logo">
+        <nav class="hidden lg:flex lg:gap-[32px] lg:uppercase lg:text-[#878787]">
+            <a class="p-[4px_8px] text-base/[24px] font-semibold tracking-[-0.02em] rounded-sm hover:text-white hover:bg-[#242323]" href="#">Home</a>
+            <a class="p-[4px_8px] text-base/[24px] font-semibold tracking-[-0.02em] rounded-sm hover:text-white hover:bg-[#242323]" href="#">Live</a>
+            <a class="p-[4px_8px] text-base/[24px] font-semibold tracking-[-0.02em] rounded-sm hover:text-white hover:bg-[#242323]"zclass="p-[4px_8px] text-base/[24px] font-semibold tracking-[-0.02em] rounded-sm hover:text-white hover:bg-[#242323]" href="#">TV show</a>
+            <a class="p-[4px_8px] text-base/[24px] font-semibold tracking-[-0.02em] rounded-sm hover:text-white hover:bg-[#242323]" href="#">Movies</a>
+            <a class="p-[4px_8px] text-base/[24px] font-semibold tracking-[-0.02em] rounded-sm hover:text-white hover:bg-[#242323] flex gap-[8px]" href="#">More <img src="./images/arrow-down.svg"></a>
+        </nav>
+        <nav class="lg:hidden">
+            <img class="border-2 border-[#383838] rounded-lg p-[10px]" src="./images/burger-button.svg">
+        </nav>
+        <div class="hidden lg:flex lg:gap-[16px]">
+            <button class="w-[56px] h-[56px] p-[16px] rounded-lg border-2 border-[#383838]" type="button"><img src="./images/search-normal.svg"></button>
+            <button class="w-[124px] h-[56px] rounded-md bg-[#F14141] text-white p-[16px_24px] font-semibold text-base/[24px] tracking-[-0.02em]" type="button">Subscribe</button>
+            <button class="w-[99px] h-[56px] rounded-md border-2 border-[#F14141] text-white text-base/[24px] font-semibold tracking-[0.02em]" type="button">Sign In</button>
+        </div>
+    </header>
+
+    <section class="flex flex-col gap-[40px] p-[40px_24px] lg:p-[120px_100px]">
+        <img class="hidden lg:block lg:absolute lg:z-[-1] lg:top-[44px] lg:right-0" src="./images/Solaris.png" alt="Solaris_poster">
+        <div class="tracking-[-0.02em] flex flex-col max-lg:items-center items-start gap-[24px] p-[0_24px] lg:w-[604px]">
+            <h2 class="text-white text-2xl/[32px] font-semibold pr-[27px] lg:text-5xl/[56px]">Solaris Synchrony: a Celestial Odyssey of Hope and Harmony</h2>
+            <p class="text-sm/[20px] text-[#878787] pr-[20px] lg:text-lg/[26px]">Against the backdrop of a dying Earth, a group of scientists races to execute a daring plan to synchronize the consciousness of humanity with a new solar system. "Solaris Synchrony" is a gripping tale of sacrifice, hope, and the unyielding spirit of exploration.</p>
+            <div class="flex flex-col lg:flex-row gap-[24px] text-white mt-[8px]">
+                <button class="rounded-md bg-[#F14141] p-[16px_24px] font-semibold text-sm/[20px] flex justify-center items-center gap-[8px] w-[327px] h-[52px] lg:w-[179px] lg:h-[56px] lg:text-base/[24px]" type="button">Watch Trailer <img src="./images/play-circle.svg"></button>
+                <button class="rounded-md border-2 border-[#F14141] text-white text-sm/[20px] font-semibold w-[327px] h-[56px] lg:w-[119px] lg:h-[56px] lg:text-base/[24px]" type="button">More Info</button>
+            </div>
+            <img class="mt-[8px]" src="./images/Indicator List.svg">
+        </div>
+        <img class="w-[628px] h-[519px] object-cover lg:hidden" src="./images/Solaris.png" alt="Solaris_poster">
+    </section>
+
+    <section class="tracking-[-0.02em] flex flex-col items-center gap-[32px] p-[40px_24px] lg:p-[120px_100px] lg:gap-[56px]">
+        <h2 class="text-2xl/[32px] font-semibold text-white text-center p-[0_15px] lg:text-5xl/[56px] lg:w-[788px]">Explore Our Wide Range of Movie Categorise and Genres</h2>
+        <div class="flex flex-col gap-[24px]">
+            <div class="text-[#878787] flex justify-center">
+                <button class="border-2 border-[#606060] bg-[#242323] text-white w-[65px] h-[52px] rounded-md text-sm/[20px] font-semibold lg:font-bold lg:text-base/[26px] lg:w-[155px] lg:h-[58px] lg:p-[16px_24px]" type="button">All</button>
+                <button class="w-[95px] h-[52px] p-[16px_24px] text-sm/[20px] font-semibold lg:font-medium lg:w-[155px] lg:text-base/[26px] lg:h-[58px] lg:p-[16px_24px]" type="button">Action</button>
+                <button class="w-[95px] h-[52px] p-[16px_24px] text-sm/[20px] font-semibold lg:font-medium lg:w-[155px] lg:text-base/[26px] lg:h-[58px] lg:p-[16px_24px]" type="button">Drama</button>
+                <button class="w-[95px] h-[52px] p-[16px_24px] text-sm/[20px] font-semibold lg:font-medium lg:w-[155px] lg:text-base/[26px] lg:h-[58px] lg:p-[16px_24px]" type="button">Comedy</button>
+                <button class="hidden lg:block lg:text-base/[26px] lg:font-medium lg:w-[155px] lg:h-[58px] lg:p-[16px_24px]" type="button">Sci-Fi</button>
+                <button class="hidden lg:block lg:text-base/[26px] lg:font-medium lg:w-[155px] lg:h-[58px] lg:p-[16px_24px]" type="button">Horror</button>
+                <button class="hidden lg:block lg:text-base/[26px] lg:font-medium lg:w-[155px] lg:h-[58px] lg:p-[16px_24px]" type="button">Romance</button>
+                <button class="hidden lg:block lg:text-base/[26px] lg:font-medium lg:w-[155px] lg:h-[58px] lg:p-[16px_24px]" type="button">Musical</button>
+            </div>
+            <div class="grid grid-cols-1 gap-[32px] lg:grid-cols-2 lg:gap-[32px]">
+                <div class="flex flex-col gap-[24px] lg:w-[592px] lg:h-[830px]">
+                    <img src="./images/Movie1.png" alt="Poster">
+                    <div class="flex flex-col items-center justify-center gap-[16px] p-[0_25px] lg:p-[0_50px]">
+                        <h3 class="text-2xl/[32px] font-semibold text-white lg:text-[32px]/[40px]">Spectral Rivieerie</h3>
+                        <p class="hidden lg:inline lg:text-lg/[26px] lg:mb-[8px] lg:font-medium lg:text-center lg:text-[#878787]">A gifted artist discovers the ability to bring her dreams to life through her paintings, but soon realizes that the spectral beings...</p>
+                        <p class="mb-[8px] text-sm/[20px] font-medium text-center text-[#878787] lg:hidden">A gifted artist discovers the ability to bring her dreams to life through her paintings, but...</p>
+                        <div class="flex flex-col gap-[16px] lg:flex-row lg:gap-[24px]">
+                            <button class="rounded-md bg-[#F14141] font-semibold text-sm/[20px] flex justify-center items-center gap-[8px] text-white w-[295px] h-[52px] lg:w-[179px] lg:h-[56px] lg:text-base/[24px]" type="button">Watch Trailer <img src="./images/play-circle.svg"></button>
+                            <button class="rounded-md border-2 border-[#F14141] text-white text-sm/[20px] font-semibold w-[295px] h-[52px] lg:w-[119px] lg:h-[56px] lg:text-base/[24px]" type="button">More Info</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex flex-col gap-[24px] lg:w-[592px] lg:h-[830px]">
+                    <img src="./images/Movie2.jpg" alt="Poster">
+                    <div class="flex flex-col items-center gap-[16px] p-[0_25px] lg:p-[0_50px]">
+                        <h3 class="text-2xl/[32px] font-semibold text-white lg:text-[32px]/[40px]">Quantum Mirage</h3>
+                        <p class="hidden lg:inline lg:text-lg/[26px] lg:mb-[8px] lg:font-medium lg:text-center lg:text-[#878787]">In a realm where constellations hold the secrets of the universe, a group of unl...</p>
+                        <p class="mb-[8px] text-sm/[20px] font-medium text-center text-[#878787] lg:hidden">In a realm where constellations hold the secrets of the universe, a group of unlikely...</p>
+                        <div class="flex flex-col gap-[16px] lg:flex-row lg:gap-[24px]">
+                            <button class="rounded-md bg-[#F14141] font-semibold text-sm/[20px] flex justify-center items-center gap-[8px] text-white w-[295px] h-[52px] lg:w-[179px] lg:h-[56px] lg:text-base/[24px]" type="button">Watch Trailer <img src="./images/play-circle.svg"></button>
+                            <button class="rounded-md border-2 border-[#F14141] text-white text-sm/[20px] font-semibold w-[295px] h-[52px] lg:w-[119px] lg:h-[56px] lg:text-base/[24px]" type="button">More Info</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="grid grid-cols-1 gap-[32px] lg:grid-cols-3 lg:gap-[32px]">
+            <div class="flex flex-col gap-[24px] lg:w-[376px] lg:h-[721px]">
+                <img class="lg:w-[376px] lg:h-[485px] object-cover" src="./images/Movie3.jpg" alt="Poster">
+                <div class="flex flex-col items-center gap-[16px] p-[0_25px]">
+                    <h3 class="text-2xl/[32px] font-semibold text-white lg:text-[32px]/[40px]">Ephemeraal Echoes</h3>
+                    <p class="hidden lg:inline lg:text-lg/[26px] lg:mb-[8px] lg:font-medium lg:text-center lg:text-[#878787]">In a world where memories are fleeting and time is a delicate illusion, a group...</p>
+                    <p class="mb-[8px] text-sm/[20px] font-medium text-center text-[#878787] lg:hidden">In a world where memories are fleeting and time is a delicate illusion, a group of individu...</p>
+                    <div class="flex flex-col gap-[16px] lg:flex-row lg:gap-[24px]">
+                        <button class="rounded-md bg-[#F14141] font-semibold text-sm/[20px] flex justify-center items-center gap-[8px] text-white w-[295px] h-[52px] lg:w-[179px] lg:h-[56px] lg:text-base/[24px]" type="button">Watch Trailer <img src="./images/play-circle.svg"></button>
+                        <button class="rounded-md border-2 border-[#F14141] text-white text-sm/[20px] font-semibold w-[295px] h-[52px] lg:w-[119px] lg:h-[56px] lg:text-base/[24px]" type="button">More Info</button>
+                    </div>
+                </div>
+            </div>
+            <div class="flex flex-col gap-[24px] lg:w-[376px] lg:h-[721px]">
+                <img class="lg:w-[376px] lg:h-[485px] object-cover" src="./images/Movie4.jpg" alt="Poster">
+                <div class="flex flex-col items-center gap-[16px] p-[0_25px]">
+                    <h3 class="text-2xl/[32px] font-semibold text-white lg:text-[32px]/[40px]">Ephemeraal Echoes</h3>
+                    <p class="hidden lg:inline lg:text-lg/[26px] lg:mb-[8px] lg:font-medium lg:text-center lg:text-[#878787]">In a realm where constellations hold the secrets of the universe, a group of unl...</p>
+                    <p class="mb-[8px] text-sm/[20px] font-medium text-center text-[#878787] lg:hidden">In a realm where constellations hold the secrets of the universe, a group of unlikely...</p>
+                    <div class="flex flex-col gap-[16px] lg:flex-row lg:gap-[24px]">
+                        <button class="rounded-md bg-[#F14141] font-semibold text-sm/[20px] flex justify-center items-center gap-[8px] text-white w-[295px] h-[52px] lg:w-[179px] lg:h-[56px] lg:text-base/[24px]" type="button">Watch Trailer <img src="./images/play-circle.svg"></button>
+                        <button class="rounded-md border-2 border-[#F14141] text-white text-sm/[20px] font-semibold w-[295px] h-[52px] lg:w-[119px] lg:h-[56px] lg:text-base/[24px]" type="button">More Info</button>
+                    </div>
+                </div>
+            </div>
+            <div class="flex flex-col gap-[24px] lg:w-[376px] lg:h-[721px]">
+                <img class="lg:w-[376px] lg:h-[485px] object-cover" src="./images/Movie5.jpg" alt="Poster">
+                <div class="flex flex-col items-center gap-[16px] p-[0_25px]">
+                    <h3 class="text-2xl/[32px] font-semibold text-white lg:text-[32px]/[40px]">Ephemeraal Echoes</h3>
+                    <p class="hidden lg:inline lg:text-lg/[26px] lg:mb-[8px] lg:font-medium lg:text-center lg:text-[#878787]">Against the backdrop of a dying Earth, a group of scientists races to execute...</p>
+                    <p class="mb-[8px] text-sm/[20px] font-medium text-center text-[#878787] lg:hidden">Against the backdrop of a dying Earth, a group of scientists races to execute a darin...</p>
+                    <div class="flex flex-col gap-[16px] lg:flex-row lg:gap-[24px]">
+                        <button class="rounded-md bg-[#F14141] font-semibold text-sm/[20px] flex justify-center items-center gap-[8px] text-white w-[295px] h-[52px] lg:w-[179px] lg:h-[56px] lg:text-base/[24px]" type="button">Watch Trailer <img src="./images/play-circle.svg"></button>
+                        <button class="rounded-md border-2 border-[#F14141] text-white text-sm/[20px] font-semibold w-[295px] h-[52px] lg:w-[119px] lg:h-[56px] lg:text-base/[24px]" type="button">More Info</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="tracking-[-0.02em] p-[0_24px] flex flex-col items-center gap-[16px] lg:p-[120px_100px_0_100px] lg:gap-[56px]">
+        <div class="text-white flex flex-col items-center gap-[16px] lg:flex-row lg:items-start lg:gap-[56px]">
+            <h2 class="font-semibold pr-[20px] text-2xl/[32px] max-lg:pl-[10px] lg:text-5xl/[56px] lg:w-[592px]">Discover the Our Latest News</h2>
+            <div class="flex flex-col max-lg:items-center max-lg:mb-[20px] gap-[24px]">
+                <p class="text-[#878787] text-sm/[20px] max-lg:pl-[10px] lg:text-lg/[26px] lg:w-[592px]">Stay on the pulse of entexrtainment with our Latest News! Dive into the heart of the film world as we bring you exclusive updates</p>
+                <button class="rounded-md bg-[#F14141] font-semibold text-sm/[20px] flex justify-center items-center gap-[8px] text-white w-[327px] h-[52px] lg:w-[177px] lg:h-[56px] lg:text-base/[24px]" type="button">See All Our News</button>
+            </div>
+        </div>
+        <div class="w-[327px] h-[456px] lg:w-[1240px] lg:h-[417px] flex flex-col gap-[24px] lg:flex-row lg:gap-[56px]">
+            <img class="object-cover w-[327px] h-[236px] lg:w-[592px] lg:h-[417px]" src="./images/Movie6.png" alt="Movie-poster">
+            <div class="flex flex-col justify-center gap-[16px] lg:gap-[24px]">
+                <h3 class="lg:hidden text-white text-2xl/[32px] font-semibold"><q>Solaris Synchrony:</q> Fires Up on Trackiing with $50M Op...</h3>
+                <h3 class="hidden lg:block text-white text-[32px]/[40px] font-semibold w-[590px]"><q>Solaris Synchrony:</q> Fires Up on Trackiing with $50M Opening</h3>
+                <p class="text-[#878787] text-sm/[20px] font-medium lg:hidden">Against the backdrop of a dying Earth, a group of scientists races to execute a daring plan to synch</p>
+                <p class="hidden lg:block text-[#878787] text-lg/[26px] font-medium w-[592px]">Against the backdrop of a dying Earth, a group of scientists races to execute a daring plan to synchronize the consciousness of humanity with a new solar system. "Solaris Synchrony" is a gripping tale of sacrif...</p>
+                <button class="flex justify-center gap-[8px] items-center text-white bg-[#242323] rounded-md w-[327px] h-[52px] border border-[#383838] p-[16px_24px] lg:mt-[8px] lg:w-[161px] lg:h-[56px] lg:text-base/[24px]" type="button">Read More <img src="./images/arrow-right.svg"></button>
+            </div>
+        </div>
+    </section>
+
+    <section class="tracking-[-0.02em] p-[40px_24px] lg:p-[120px_100px]">
+        <div class="flex flex-col max-lg:items-center lg:justify-center gap-[32px] lg:flex-row lg:gap-[56px]">
+           <div class="w-[327px] h-[456px] lg:w-fit lg:h-fit flex flex-col gap-[24px] items-center justify-center lg:gap-[32px]">
+            <img class="object-cover w-[327px] h-[236px] lg:w-[376px] lg:h-[358px]" src="./images/Movie3.jpg" alt="Movie-poster">
+            <div class="flex flex-col justify-center gap-[16px] lg:gap-[24px]">
+                <h3 class="lg:hidden text-white text-2xl/[32px] font-semibold">In a world where memories are fleeting and time is a de...</h3>
+                <p class="hidden lg:block text-white text-2xl/[32px] font-medium w-[376px]">In a world where memories are fleeting and time is a delicate illu...</p>
+                <p class="text-[#878787] text-sm/[20px] font-medium lg:hidden">In a realm where constellations hold the secrets of the universe, a group of unlikely heroes embarks...</p>
+                <button class="flex justify-center gap-[8px] items-center text-white bg-[#242323] rounded-md w-[327px] h-[52px] border border-[#383838] p-[16px_24px] lg:hidden" type="button">Read More <img src="./images/arrow-right.svg"></button>
+            </div>
+            </div>
+            <div class="w-[327px] h-[456px] lg:w-fit lg:h-fit flex flex-col gap-[24px] items-center justify-center lg:gap-[32px]">
+                <img class="object-cover w-[327px] h-[236px] lg:w-[376px] lg:h-[358px]" src="./images/Movie2.jpg" alt="Movie-poster">
+                <div class="flex flex-col justify-center gap-[16px] lg:gap-[24px]">
+                    <h3 class="lg:hidden text-white text-2xl/[32px] font-semibold">A brilliant physicist stumbles upon a groundbreaking dis...</h3>
+                    <p class="hidden lg:block text-white text-2xl/[32px] font-medium w-[376px]">A brilliant physicist stumbles upon a groundbreaking discover...</p>
+                    <p class="text-[#878787] text-sm/[20px] font-medium lg:hidden">Against the backdrop of a dying Earth, a group of scientists races to execute a daring plan to synch</p>
+                    <button class="flex justify-center gap-[8px] items-center text-white bg-[#242323] rounded-md w-[327px] h-[52px] border border-[#383838] p-[16px_24px] lg:hidden" type="button">Read More <img src="./images/arrow-right.svg"></button>
+                </div>
+            </div>
+            <div class="w-[327px] h-[456px] lg:w-fit lg:h-fit flex flex-col gap-[24px] items-center justify-center lg:gap-[32px]">
+                <img class="object-cover w-[327px] h-[236px] lg:w-[376px] lg:h-[358px]" src="./images/Movie7.jpg" alt="Movie-poster">
+                <div class="flex flex-col justify-center gap-[16px] lg:gap-[24px]">
+                    <h3 class="lg:hidden text-white text-2xl/[32px] font-semibold">Against the backdrop of a dying Earth, a group of scie...</h3>
+                    <p class="hidden lg:block text-white text-2xl/[32px] font-medium w-[376px]">Against the backdrop of a dying Earth, a group of scientists race...</p>
+                    <p class="text-[#878787] text-sm/[20px] font-medium lg:hidden">In a realm where constellations hold the secrets of the universe, a group of unlikely heroes embarks...</p>
+                    <button class="flex justify-center gap-[8px] items-center text-white bg-[#242323] rounded-md w-[327px] h-[52px] border border-[#383838] p-[16px_24px] lg:hidden" type="button">Read More <img src="./images/arrow-right.svg"></button>
+                </div>
+            </div> 
+        </div>
+    </section>
+
+    <section class="p-[40px_24px] tracking-[-0.02em] flex flex-col gap-[56px] lg:flex-row lg:p-[120px_100px] justify-center items-center lg:gap-[56px]">
+        <div class="flex flex-col items-center gap-[24px] tracking-[-0.02em] lg:items-start">
+            <h3 class="text-white text-2xl/[32px] font-semibold lg:text-5xl/[56px] lg:w-[498px]">Frequently Asked Question</h3>
+            <p class="text-[#878787] text-sm/[20px] text-medium lg:text-lg/[26px] lg:w-[498px]">Check out our Frequently Asked Questions section for everything you need to know about your movie streaming experience.</p>
+            <div class="w-[327px] h-[206px] lg:w-[498px] lg:h-[248px] p-[24px_0] flex flex-col items-center gap-[16px] rounded-2xl relative overflow-hidden">
+                <img class="absolute rotate-[-45deg] scale-150 -z-10 top-0 left-[55px] lg:top-[-50px] lg:left-20" src="./images/bg-image.jpg" alt="image">
+                <h3 class="text-white text-lg/[26px] font-semibold lg:text-2xl/[32px]">Still Have a Question?</h3>
+                <p class="text-[#878787] text-center text-sm/[20px] font-medium lg:w-[309px] lg:text-lg/[26px]">Lorem Ipsum is simply dummy text of the printing and typesetting</p>
+                <button class="rounded-md bg-[#F14141] font-semibold text-sm/[20px] flex justify-center items-center gap-[8px] text-white mt-[8px] lg:mt-[18px] w-[327px] h-[52px] lg:w-[132px] lg:h-[56px] lg:text-base/[24px]">Conact Us</button>
+            </div>
+        </div>
+            <div class="flex flex-col bg-[#242323] rounded-xl">
+                <div class="flex flex-col gap-[16px] text-white p-[16px] lg:p-[24px]">
+                    <span class="flex justify-between text-lg/[26px] font-semibold lg:text-2xl/[32px]">What is Mostream? <img src="./images/minus-cirlce.svg"></span>
+                    <p class="text-[#878787] p-[0_60px_0_0] text-sm/[20px] font-medium lg:w-[590px] lg:text-lg/[26px]">Mostream is not just a platform; it's your VIP pass to a universe of captivating content that transcends the ordinary. Say goodbye to the mundane and embrace the extraordinary.</p>
+                </div>
+                <div class="flex flex-col gap-[16px] text-white p-[16px] border-t-2 border-[#383838] p-[24px]">
+                    <span class="flex justify-between text-lg/[26px] font-semibold lg:text-2xl/[32px]">What Devices are Compatible?<img src="./images/add-circle.svg"></span>
+                </div>
+                <div class="flex flex-col gap-[16px] text-white p-[16px] border-t-2 border-[#383838] p-[24px]">
+                    <span class="flex justify-between text-lg/[26px] font-semibold lg:text-2xl/[32px]">Can I Download Movies for Offline Viewing<img class="ml-[60px]" src="./images/add-circle.svg"></span>
+                </div>
+                <div class="flex flex-col gap-[16px] text-white p-[16px] border-t-2 border-[#383838] p-[24px]">
+                    <span class="flex justify-between text-lg/[26px] font-semibold lg:text-2xl/[32px]">What Genres Do Your Offer?<img src="./images/add-circle.svg"></span>
+                </div>
+                <div class="flex flex-col gap-[16px] text-white p-[16px] border-t-2 border-[#383838] p-[24px]">
+                    <span class="flex justify-between text-lg/[26px] font-semibold lg:text-2xl/[32px]">How Does Billing Work?<img src="./images/add-circle.svg"></span>
+                </div>
+            </div>
+    </section>
+
+    <section class="tracking-[-0.02em]">
+        <div class="p-[60px_24px] h-[648px] flex flex-col justify-center items-center gap-[24px] text-white text-center relative overflow-hidden">
+            <img class="absolute -z-10 max-lg:scale-[175%]" src="./images/space.jpg" alt="bg-image">
+            <h2 class="text-2xl/[26px] font-semibold w-[327px] lg:text-[48px]/[56px] lg:w-[964px]">Unlock Your Cinematic Experience! <br> Ready to Dive Into Movie Magic</h2>
+            <p class="text-sm/[20px] font-medium text-[#878787] lg:text-[24px]/[32px] w-[327px] lg:w-[964px]">Embark on a journey beyond the ordinary and unlock the door to a world where every frame tells a story and every scene is a masterpiece.</p>
+            <div class="flex flex-col items-center lg:flex-row gap-[8px]">
+                <input class="bg-[#101010] w-[327px] h-[52px] lg:w-[320px] lg:h-[56px] p-[16px] rounded-md outline-none border-2 border-[#383838]" type="text" placeholder="Input email">
+                <button class="lg:w-[124px] lg:h-[56px] rounded-md bg-[#F14141] text-white p-[16px_24px] font-medium lg:font-semibold text-base/[24px] w-[327px] h-[52px]" type="button">Subscribe</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-[#101010] p-[40px_24px] flex flex-col justify-center gap-[24px] lg:p-[80px_100px_56px_100px]">
+        <div class="flex flex-col items-start justify-center gap-[24px] lg:flex-row">
+            <div class="flex flex-col items-start gap-[16px]">
+                <img class="max-lg:w-[140px] h-[40px] object-contain" src="./images/Logo.png" alt="Logo">
+                <p class="text-[#878787] w-fit text-sm/[20px] lg:text-lg/[26px] lg:w-[468px] lg:mr-[16px]">where every frame tells a story, and every click opens the door to a world of limitless entertainment. Immerse yourself in a universe of unparalleled movie.</p>
+            </div>
+            <div class="grid grid-cols-2 gap-[24px] lg:grid-cols-4">
+                <div class="text-white flex flex-col gap-[12px] font-medium text-sm/[20px] lg:mr-[12px] lg:text-lg/[26px]">
+                    <a href="#">Home</a>
+                    <a href="#">Movies</a>
+                    <a href="#">TV Shows</a>
+                    <a href="#">Redeem</a>
+                </div>
+                <div class="text-white flex flex-col gap-[12px] font-medium text-sm/[20px] lg:mr-[12px] lg:text-lg/[26px]">
+                    <a href="#">About</a>
+                    <a href="#">Career</a>
+                    <a href="#">Investors</a>
+                    <a href="#">Contact Us</a>
+                </div>
+                <div class="text-white flex flex-col gap-[12px] font-medium text-sm/[20px] lg:mr-[12px] lg:text-lg/[26px]">
+                    <a href="#">FAQ</a>
+                    <a href="#">Help Center</a>
+                    <a href="#">Media Center</a>
+                    <a href="#">Cookie Preferences</a>
+                </div>
+                <div class="text-white flex flex-col gap-[12px] font-medium text-sm/[20px] lg:mr-[12px] lg:text-lg/[26px]">
+                    <p>Stay up to date</p>
+                    <div class="flex gap-[16px]">
+                        <img class="rounded-full bg-[#242323] p-[4px]" src="./images/facebook.svg">
+                        <img class="rounded-full bg-[#242323] p-[4px]" src="./images/instagram.svg">
+                        <img class="rounded-full bg-[#242323] p-[4px]" src="./images/tiktok.svg">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="text-[#878787] border-t border-[#383838] flex flex-col gap-[12px] pt-[24px] lg:flex-row lg:justify-between lg:pt-[37px]">
+            <p class="font-medium text-sm/[20px] lg:text-lg/[26px]">© 2023 Mostream all rights reserved</p>
+            <p class="font-medium text-sm/[20px] lg:text-lg/[26px]">Terms and condition • Privacy Policy</p>
+        </div>
+    </footer>
+</body>
+</html>
